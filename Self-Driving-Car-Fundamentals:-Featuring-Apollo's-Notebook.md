@@ -20,6 +20,17 @@ HD Map, Simulation, Data Platform (Apollo Scape), Security, Over-The-Air (OTA), 
 ### Annotated data with labels:          
 Traffic Lights Data, Obstacles with Bounding Boxes, Semantic Segmentation Data             
 # 2.HD Maps    
+## 2.4.Localization, Perception, Planning with Maps
+Region of Interest (ROI): improve both detection accuracy and speed   
+## 2.5.Apollo HD Map            
+OpenDRIVE format: industry-wide mapping standard            
+### Standard OpenDRIVE vs. Apollo OpenDRIVE
+#### Application Scenario
+Standard OpenDRIVE:                  
+Apollo OpenDRIVE:          
+#### Elemental Form Expression
+Standard OpenDRIVE:       
+Apollo OpenDRIVE:            
 # 3.Localization  
 # 4.Perception   
 # 5.Prediction   
