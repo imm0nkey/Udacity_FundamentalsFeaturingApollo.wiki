@@ -68,7 +68,9 @@ Low Frequency Update - 10 Hz (Con)
 Accelerometer, Gyroscope     
 ### Inertial Navigation Pros and Cons    
 High Frequency Update - 1000 Hz (Pro)     
-Motion error increases with time (Con)     
+Motion error increases with time (Con)       
+### Even a combined GPS and IMU system won't completely solve our localization problem, since if we are traveling in the mountains, or in urban canyons, or worst of all in underground tunnels, then we might go for long periods of time without a GPS update.
+
 # 4.Perception   
 # 5.Prediction   
 # 6.Planning    
