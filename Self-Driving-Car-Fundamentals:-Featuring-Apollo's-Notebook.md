@@ -23,14 +23,29 @@ Traffic Lights Data, Obstacles with Bounding Boxes, Semantic Segmentation Data
 ## 2.4.Localization, Perception, Planning with Maps
 Region of Interest (ROI): improve both detection accuracy and speed   
 ## 2.5.Apollo HD Map            
-OpenDRIVE format: industry-wide mapping standard            
-### Standard OpenDRIVE vs. Apollo OpenDRIVE
-#### Application Scenario
-Standard OpenDRIVE:                  
-Apollo OpenDRIVE:          
-#### Elemental Form Expression
-Standard OpenDRIVE:       
-Apollo OpenDRIVE:            
+OpenDRIVE format: industry-wide mapping standard                        
+### Standard OpenDRIVE vs. Apollo OpenDRIVE                  
+#### Application Scenario                           
+Standard OpenDRIVE: Primarily used in simulation scenarios                 
+Apollo OpenDRIVE: Primarily applied to real-world self-driving scenes                          
+#### Elemental Form Expression                                               
+Standard OpenDRIVE: Describe lane shape using curve equations and offsets based on reference line                  
+Apollo OpenDRIVE: Describe element shapes using absolute coordinate sequences   
+#### Elemental Richness          
+Standard OpenDRIVE: Provide common element types such as Road, Junction, Signal, and Object                   
+Apollo OpenDRIVE: Refine element expression and enrich element attributes. Such as adding new no-parking areas, crosswalks, deceleration belts, stop lines, parking allowance signs, deceleration allowance signs, etc               
+#### Adaptive Driver-less algorithm               
+Standard OpenDRIVE: N/A                 
+Apollo OpenDRIVE: Integrate Baidu's driver-less experience to enhance the feasibility and reliability of driver-less algorithmes     
+## 2.6.Apollo HD Map Construction    
+### Apollo HD Map Construction                     
+Data Sourcing: Road
+Data Processing: Point Could Registration, Localization          
+Object Detection: Object Detection, Point Cloud Classification    
+Manual Verification: Lane/Curb, Traffic Light/Sign, Virtual Lane   
+Map Products: HD Map, Localization Map, Point Cloud Map              
+### Survey Vehicle                  
+Independently Developed Data Acquisition Vehicle: GPS, Inertial Measurement Units (IMU), Antenna, LiDAR, Camera                  
 # 3.Localization  
 # 4.Perception   
 # 5.Prediction   
