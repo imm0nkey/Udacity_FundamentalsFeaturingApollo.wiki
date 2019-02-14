@@ -45,19 +45,29 @@ Object Detection: Object Detection, Point Cloud Classification
 Manual Verification: Lane/Curb, Traffic Light/Sign, Virtual Lane   
 Map Products: HD Map, Localization Map, Point Cloud Map              
 ### Survey Vehicle                  
-Independently Developed Data Acquisition Vehicle: GPS, Inertial Measurement Units (IMU), Antenna, LiDAR, Camera                  
+#### Independently Developed Data Acquisition Vehicle:     
+GPS, Inertial Measurement Units (IMU), Antenna, LiDAR, Camera                  
 # 3.Localization  
 ## 3.1.Intro to Localization     
 ### Common localization measures for self-driving cars:    
 GNSS RTK, Inertial Navigation, LiDar Localization, Visual Localization                            
 ## 3.3.GNSS (Global Navigation Satellite System) RTK (Real Time Kinematic positioning)
 ### GNSS
-Satellites, Control Stations, Receivers                      
+Satellites(4), Control Stations, Receivers                      
 Distance = C (Speed of Light = 3*10^8 m/s) * Time  
 ### RTK
-Base Stations    
-![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/4.jfif)         
-     
+Satellites, Base Stations, Receivers          
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/4.jfif)                   
+### GPS Pros and Cons              
+Accurate with RTK (Pro)                 
+Poor Performance in Urban Area and Canyons (Con)                      
+Low Frequency Update - 10 Hz (Con)                    
+## 3.4.Inertial Navigation       
+### Main Components of an Inertial Measurement Unit (IMU):     
+Accelerometer, Gyroscope     
+### Inertial Navigation Pros and Cons    
+High Frequency Update - 1000 Hz (Pro)     
+Motion error increases with time (Con)     
 # 4.Perception   
 # 5.Prediction   
 # 6.Planning    
