@@ -62,7 +62,8 @@ Satellites, Base Stations, Receivers
 Accurate with RTK (Pro)                 
 Poor Performance in Urban Area and Canyons (Con)                      
 Low Frequency Update - 10 Hz (Con)                    
-## 3.4.Inertial Navigation       
+## 3.4.Inertial Navigation    
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/5.jfif)      
 ### Main Components of an Inertial Measurement Unit (IMU):     
 Accelerometer, Gyroscope     
 ### Inertial Navigation Pros and Cons    
