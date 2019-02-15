@@ -83,11 +83,10 @@ Particle Filter: trees, lane lines
 ### Visual Localization Pros and Cons    
 Image data is easy to obtain (Pro)     
 Lack of three-dimensional information and the reliance on three-dimensional maps (Con)
-## 3.7.Apollo Localization          
-
-Inertial navigation solution is used for the prediction step of the Kalman filter         
-GNSS and LiDAR localization are used for the measurement update step of the Kalman filter                   
-
+## 3.7.Apollo Localization    
+Inertial navigation solution is used for the prediction step of the Kalman filter            
+GNSS and LiDAR localization are used for the measurement update step of the Kalman filter            
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/7.jfif)           
 # 4.Perception   
 # 5.Prediction   
 # 6.Planning    
