@@ -72,7 +72,12 @@ Motion error increases with time (Con)
 ### Even a combined GPS and IMU system won't completely solve our localization problem, since if we are traveling in the mountains, or in urban canyons, or worst of all in underground tunnels, then we might go for long periods of time without a GPS update.
 ## 3.5.LiDAR Localization        
 ### Matching point clouds:     
-Iterative closest point (ICP), Histogram Filter Algorithm - Sum of Squared Differences (SSD)
+Iterative closest point (ICP), Histogram Filter - Sum of Squared Differences (SSD), Kalman filter                 
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/6.jfif)     
+### LiDAR Localization Pros and Cons    
+Robustness (Pro)     
+Difficulty of constructing high-definition maps and keeping update (Con)     
+## 3.6.Visual Localization 
 
 # 4.Perception   
 # 5.Prediction   
