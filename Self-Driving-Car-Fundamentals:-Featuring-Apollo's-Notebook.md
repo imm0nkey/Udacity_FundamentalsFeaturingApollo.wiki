@@ -77,7 +77,16 @@ Iterative closest point (ICP), Histogram Filter - Sum of Squared Differences (SS
 ### LiDAR Localization Pros and Cons    
 Robustness (Pro)     
 Difficulty of constructing high-definition maps and keeping update (Con)     
-## 3.6.Visual Localization 
+## 3.6.Visual Localization          
+Camera data combined with a map and GPS data can localize much batter than camera images alone    
+Particle Filter: trees, lane lines     
+### Visual Localization Pros and Cons    
+Image data is easy to obtain (Pro)     
+Lack of three-dimensional information and the reliance on three-dimensional maps (Con)
+## 3.7.Apollo Localization          
+
+Inertial navigation solution is used for the prediction step of the Kalman filter         
+GNSS and LiDAR localization are used for the measurement update step of the Kalman filter                   
 
 # 4.Perception   
 # 5.Prediction   
