@@ -70,6 +70,9 @@ Accelerometer, Gyroscope
 High Frequency Update - 1000 Hz (Pro)     
 Motion error increases with time (Con)       
 ### Even a combined GPS and IMU system won't completely solve our localization problem, since if we are traveling in the mountains, or in urban canyons, or worst of all in underground tunnels, then we might go for long periods of time without a GPS update.
+## 3.5.LiDAR Localization        
+### Matching point clouds:     
+Iterative closest point (ICP), Histogram Filter Algorithm - Sum of Squared Differences (SSD)
 
 # 4.Perception   
 # 5.Prediction   
