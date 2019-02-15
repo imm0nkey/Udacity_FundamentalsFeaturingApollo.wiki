@@ -87,9 +87,14 @@ Lack of three-dimensional information and the reliance on three-dimensional maps
 Inertial navigation solution is used for the prediction step of the Kalman filter            
 GNSS and LiDAR localization are used for the measurement update step of the Kalman filter            
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/7.jfif)           
-# 4.Perception   
-# 5.Prediction   
-# 6.Planning    
-# 7.Control    
-# 8.Congratulations    
+# 4.Perception             
+## 4.1.Introduction to Perception    
+Convolutional Neural Networks (CNN)
+## 4.3.
+
+
+# 5.Prediction 10  
+# 6.Planning 23    
+# 7.Control 12    
+# 8.Congratulations 3    
 
