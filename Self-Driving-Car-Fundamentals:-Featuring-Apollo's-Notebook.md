@@ -90,9 +90,34 @@ GNSS and LiDAR localization are used for the measurement update step of the Kalm
 # 4.Perception             
 ## 4.1.Introduction to Perception    
 Convolutional Neural Networks (CNN)
-## 4.3.
-
-
+### The perception module outputs are:    
+The 3D obstacle tracks with the heading, velocity and classification information          
+The output of traffic light detection and recognition    
+## 4.3.Computer Vision    
+### Four core tasks for perceiving the world:    
+Detection: finding out where an object is in the environment    
+Classification: determining what exactly the object is    
+Tracking: observing moving objects like other vehicles, bicycles, and pedestrians across time   
+Semantic Segmentation: matching each pixel in an image with the semantic category, such as road, car, or sky     
+### Classifier pipeline:        
+Input Data: Images   
+Pre-processing: Resizing Images, Rotating, Color Transformation    
+Feature: Shape, Wheels                 
+Classification: Determine the Class               
+## 4.4.Camera Images        
+## 4.5.LiDAR Images
+## 4.6.Machine Learning   
+## 4.7.Neural Network    
+## 4.8.Backpropagation
+## 4.9.Quiz
+## 4.10.Detection and Classification 
+## 4.11.Tracking
+## 4.12.Segmentation
+## 4.13.Apollo Perception
+## 4.14.Sensor Data Comparisons
+## 4.15.Perception Fusion Strategy
+## 4.16.Vehicle Detection Project from
+## 4.17.Summary   
 # 5.Prediction 10  
 # 6.Planning 23    
 # 7.Control 12    
