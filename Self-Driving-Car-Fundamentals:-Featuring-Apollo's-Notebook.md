@@ -104,7 +104,8 @@ Input Data: Images
 Pre-processing: Resizing Images, Rotating, Color Transformation    
 Feature: Shape, Wheels                 
 Classification: Determine the Class               
-## 4.4.Camera Images        
+## 4.4.Camera Images     
+RGB Images: Red, Green, Blue            
 ## 4.5.LiDAR Images
 ## 4.6.Machine Learning   
 ## 4.7.Neural Network    
