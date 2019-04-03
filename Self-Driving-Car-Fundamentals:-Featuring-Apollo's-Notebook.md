@@ -106,12 +106,21 @@ Feature: Shape, Wheels
 Classification: Determine the Class               
 ## 4.4.Camera Images     
 RGB Images: Red, Green, Blue            
-## 4.5.LiDAR Images
-## 4.6.Machine Learning   
-## 4.7.Neural Network    
-## 4.8.Backpropagation
-## 4.9.Quiz
+## 4.6.Machine Learning 
+### Supervised learning:      
+The model is taking advantage of ground truth labels created by humans           
+### Unsupervised learning:     
+Don't provide the ground truth labels, the computer learns on its own to recognize distinctions        
+### Semi-supervised learning:    
+Combines characteristics of supervised and unsupervised learning using a small amount of label data and a large amount of unlabeled data     
+### Reinforcement learning:       
+Allows a model to try many different approaches to solve a problem and then measures which approach is most successful         
+## 4.8.Backpropagation     
+Three-step cycle of neural network training: feed forward, error measurement and backpropagation             
+## 4.9.Convolutional Neural Networks    
+A type of artificial neural network works particularly well for perception problems, are designed to accept multi-dimensional input including the two-dimensional and three-dimensional shapes that define most sensor data      
 ## 4.10.Detection and Classification 
+
 ## 4.11.Tracking
 ## 4.12.Segmentation
 ## 4.13.Apollo Perception
