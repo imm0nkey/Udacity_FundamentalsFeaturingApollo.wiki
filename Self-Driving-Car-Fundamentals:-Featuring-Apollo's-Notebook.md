@@ -120,7 +120,7 @@ Three-step cycle of neural network training: feed forward, error measurement and
 ## 4.9.Convolutional Neural Networks    
 A type of artificial neural network works particularly well for perception problems, are designed to accept multi-dimensional input including the two-dimensional and three-dimensional shapes that define most sensor data      
 ## 4.10.Detection and Classification 
-
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/8.jfif)     
 ## 4.11.Tracking
 ## 4.12.Segmentation
 ## 4.13.Apollo Perception
