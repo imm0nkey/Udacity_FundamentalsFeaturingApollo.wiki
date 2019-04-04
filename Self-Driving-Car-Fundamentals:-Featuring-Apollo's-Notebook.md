@@ -122,10 +122,11 @@ A type of artificial neural network works particularly well for perception probl
 ## 4.10.Detection and Classification 
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/8.jfif)     
 ## 4.11.Tracking     
-Handles occlusion, preserves identity               
+Handles Occlusion & Preserves Identity               
 ## 4.12.Segmentation
-FCN: Fully Convolutional Network
-## 4.13.Apollo Perception
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/9.jfif)     
+## 4.13.Apollo Perception         
+ROI: Region of Interest        
 ## 4.14.Sensor Data Comparisons
 ## 4.15.Perception Fusion Strategy
 ## 4.16.Vehicle Detection Project from
