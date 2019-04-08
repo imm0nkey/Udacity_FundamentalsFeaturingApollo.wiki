@@ -141,9 +141,10 @@ Updates the measurements from different sensors all at the same time
 Updates the sensor measurements one at a time as they arrive
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/14.jfif)   
 # 5.Prediction   
-## 5.1.Introduction to Prediction
-## 5.2.Sebastian's Take
-## 5.3.Prediction Approaches
+## 5.3.Prediction Approaches    
+### Two different prediction approaches: 
+Model-based prediction & Data-driven prediction
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/14.jfif)       
 ## 5.4.Lane-Sequence-Based Prediction    
 ## 5.5.Obstacle Status   
 ## 5.6.Predict Target Lane   
