@@ -146,9 +146,9 @@ Updates the sensor measurements one at a time as they arrive
 Model-based prediction & Data-driven prediction
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/15.jfif)       
 ## 5.4.Lane-Sequence-Based Prediction    
-![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/15.jfif)       
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/16.jfif)       
 ## 5.5.Obstacle Status   
-## 5.6.Predict Target Lane   
+Position, speed, heading, acceleration, and the position of the object inside the lane segment        
 ## 5.7.Recurrent Neural Networks   
 ## 5.8.RNNs for Target Lane Prediction   
 ## 5.9.Trajectory Generation     
