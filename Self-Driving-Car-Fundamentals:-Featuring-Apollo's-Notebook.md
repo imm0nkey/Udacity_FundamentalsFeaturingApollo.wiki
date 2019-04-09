@@ -155,8 +155,9 @@ Recurrent Neural Networks (RNN) are an approach to prediction that takes special
 Multi-layer perceptron network (MLP): a basic network architecture accepts data, feeds the data through multiple hidden layers, and produces an output      
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/17.jfif)       
 ## 5.8.RNNs for Target Lane Prediction   
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/19.jfif)   
 ## 5.9.Trajectory Generation     
-## 5.10.Summary    
+Notice the position and heading of the vehicle at both points represent the initial state and the final state of a motion model, fit a polynomial model using these two conditions   
 # 6.Planning 23    
 # 7.Control 12    
 # 8.Congratulations 3    
