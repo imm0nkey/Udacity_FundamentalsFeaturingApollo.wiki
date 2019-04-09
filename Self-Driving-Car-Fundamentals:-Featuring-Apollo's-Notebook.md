@@ -176,8 +176,11 @@ f value: g value + h value
 ## 6.8.3D trajectory
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/22.jfif)
 ## 6.9.Evaluating a Trajectory
-Collision-free/obstacle-free, comfortable, viable, and legal trajectories           
-## 6.10.Frenet Coordinates
+Collision-free/obstacle-free, comfortable, viable, and legal trajectories     
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/23.jfif)      
+## 6.10.Frenet Coordinates    
+S: Longitudinal Axis, D: Lateral Axis
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/23.jfif)      
 ## 6.11.Path-Velocity Decoupled Planning  
 ## 6.12.Path Generation and Selection
 ## 6.13.ST Graph
