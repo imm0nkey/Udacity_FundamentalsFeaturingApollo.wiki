@@ -167,6 +167,10 @@ Destination
 ## 6.4.World to Graph    
 Graph consists of nodes and edges      
 ## 6.5.Grid World     
+g value: the cost to travel from the start node to the candidate node   
+h value: the estimated cost, or heuristic cost to travel from the candidate node to the goal           
+f value: g value + h value
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/20.jfif)
 ## 6.6.A* 
 ## 6.7.From Routing to Trajectories
 ## 6.8.3D trajectory
