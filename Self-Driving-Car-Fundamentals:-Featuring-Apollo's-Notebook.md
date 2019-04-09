@@ -158,7 +158,48 @@ Multi-layer perceptron network (MLP): a basic network architecture accepts data,
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/19.jfif)   
 ## 5.9.Trajectory Generation     
 Notice the position and heading of the vehicle at both points represent the initial state and the final state of a motion model, fit a polynomial model using these two conditions   
-# 6.Planning 23    
-# 7.Control 12    
-# 8.Congratulations 3    
+# 6.Planning
+## 6.3.Routing
+### Three inputs of routing:
+Map, includes road network and real-time traffic information         
+Current position on the map      
+Destination      
+## 6.4.World to Graph    
+Graph consists of nodes and edges      
+## 6.5.Grid World     
+## 6.6.A* 
+## 6.7.From Routing to Trajectories
+## 6.8.3D trajectory
+## 6.9.Evaluating a Trajectory
+## 6.10.Frenet Coordinates
+## 6.11.Path-Velocity Decoupled Planning  
+## 6.12.Path Generation and Selection
+## 6.13.ST Graph
+## 6.14.Speed Profile
+## 6.15.Optimization
+## 6.16.Trajectory Generation for Path Velocity Planning
+## 6.17.Lattice Planning
+## 6.18.Ending States for ST Trajectories
+## 6.19.Ending States for SL Trajectories
+## 6.20.Polynomial
+## 6.21.Trajectory Generation for Lattice Planning
+## 6.22.Path Planning Project from SDCND
+## 6.23.Summary
+# 7.Control
+## 7.1.Introduction to Control
+## 7.2.Sebastian's Talk
+## 7.3.Control Pipeline
+## 7.4.PID Control
+## 7.5.PID Pros and Cons
+## 7.6.Linear Quadratic Regulator
+## 7.7.Model Predictive Control  
+## 7.8.Time Horizon and Vehicle Model
+## 7.9.Optimization for MPC
+## 7.10.MPC Pros and Cons 
+## 7.11.Control Projects from SDCND
+## 7.12.Summary   
+# 8.Congratulations
+## 8.1.Congratulations from the Team
+## 8.2.Sebastian's Talk
+## 8.3.Self-Driving Car Engineer Nanodegree Program Project Demos
 
