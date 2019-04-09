@@ -149,7 +149,10 @@ Model-based prediction & Data-driven prediction
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/16.jfif)       
 ## 5.5.Obstacle Status   
 Position, speed, heading, acceleration, and the position of the object inside the lane segment        
-## 5.7.Recurrent Neural Networks   
+## 5.7.Recurrent Neural Networks     
+Recurrent Neural Networks (RNN) are an approach to prediction that takes special advantage of time-series data      
+Multi-layer perceptron network (MLP): a basic network architecture accepts data, feeds the data through multiple hidden layers, and produces an output      
+
 ## 5.8.RNNs for Target Lane Prediction   
 ## 5.9.Trajectory Generation     
 ## 5.10.Summary    
