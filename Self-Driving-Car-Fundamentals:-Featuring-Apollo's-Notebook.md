@@ -180,9 +180,14 @@ Collision-free/obstacle-free, comfortable, viable, and legal trajectories
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/23.jfif)      
 ## 6.10.Frenet Coordinates    
 S: Longitudinal Axis, D: Lateral Axis
-![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/23.jfif)      
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/24.jfif)      
 ## 6.11.Path-Velocity Decoupled Planning  
-## 6.12.Path Generation and Selection
+### Two steps of Path-Velocity Decoupled Planning:     
+Path planning, speed planning (speed profile)        
+### EM Planning     
+Path-Velocity Decoupled Planning is also called EM planning           
+## 6.12.Path Generation and Selection       
+
 ## 6.13.ST Graph
 ## 6.14.Speed Profile
 ## 6.15.Optimization
