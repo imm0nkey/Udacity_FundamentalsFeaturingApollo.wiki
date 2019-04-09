@@ -172,8 +172,7 @@ h value: the estimated cost, or heuristic cost to travel from the candidate node
 f value: g value + h value
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/20.jfif)
 ## 6.6.A*     
-
-## 6.7.From Routing to Trajectories
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/21.jfif)
 ## 6.8.3D trajectory
 ## 6.9.Evaluating a Trajectory
 ## 6.10.Frenet Coordinates
