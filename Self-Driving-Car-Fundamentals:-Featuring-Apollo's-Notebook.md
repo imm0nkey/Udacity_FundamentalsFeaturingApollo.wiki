@@ -193,16 +193,33 @@ Distance from obstacles
 Changes in speed and curvature     
 Stress on the vehicle    
 ## 6.13.ST Graph
-![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/24.jfif)  
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/25.jfif)  
 ## 6.14.Speed Profile
+### Constraints might include:     
+legal constraints such as speed limits    
+distance constraints such as distances from obstacles    
+physical constraints on the car such as acceleration limits    
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/26.jfif)    
 ## 6.15.Optimization
-## 6.16.Trajectory Generation for Path Velocity Planning
-## 6.17.Lattice Planning
-## 6.18.Ending States for ST Trajectories
-## 6.19.Ending States for SL Trajectories
-## 6.20.Polynomial
-## 6.21.Trajectory Generation for Lattice Planning
-## 6.22.Path Planning Project from SDCND
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/27.jfif)  
+## 6.16.Trajectory Generation for Path Velocity Planning         
+Generate multiple candidate paths around other vehicles     
+Evaluate candidate paths using a cost function     
+Select the lowest cost path       
+Use ST Graph for speed planning        
+Block off parts of the ST Graph based on the position of other vehicles over time       
+Identify the best speed profile for ST Graph subject to constraints in the cost function by optimization engine      
+Apply quadratic programming to smooth the path and the speed profile     
+Combine the path and speed profile together to construct a trajectory        
+## 6.17.Lattice Planning        
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/28.jfif)     
+## 6.18.Ending States for ST Trajectories    
+### Three groups of ending states:    
+Cruising: end at a constant velocity after the planning step     
+Following: appear behind a certain car at time t, velocity and acceleration depend on the lead vehicle     
+Stopping: sample where and when the vehicle would stop, fix both velocity and acceleration to zero              
+## 6.20.Polynomial   
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/29.jfif)  
 ## 6.23.Summary
 # 7.Control
 ## 7.1.Introduction to Control
