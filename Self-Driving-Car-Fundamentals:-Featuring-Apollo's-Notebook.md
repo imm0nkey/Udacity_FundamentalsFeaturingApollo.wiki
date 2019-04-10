@@ -187,8 +187,13 @@ Path planning, speed planning (speed profile)
 ### EM Planning     
 Path-Velocity Decoupled Planning is also called EM planning           
 ## 6.12.Path Generation and Selection       
-
+### Cost function could take into account:     
+Deviation from the center of the lane     
+Distance from obstacles     
+Changes in speed and curvature     
+Stress on the vehicle    
 ## 6.13.ST Graph
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/24.jfif)  
 ## 6.14.Speed Profile
 ## 6.15.Optimization
 ## 6.16.Trajectory Generation for Path Velocity Planning
