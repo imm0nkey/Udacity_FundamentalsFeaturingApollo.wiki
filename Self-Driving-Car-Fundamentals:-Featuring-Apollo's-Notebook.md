@@ -220,14 +220,30 @@ Following: appear behind a certain car at time t, velocity and acceleration depe
 Stopping: sample where and when the vehicle would stop, fix both velocity and acceleration to zero              
 ## 6.20.Polynomial   
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/29.jfif)  
-## 6.23.Summary
 # 7.Control
-## 7.1.Introduction to Control
-## 7.2.Sebastian's Talk
-## 7.3.Control Pipeline
-## 7.4.PID Control
-## 7.5.PID Pros and Cons
+## 7.1.Introduction to Control    
+### Three control strategies:     
+Proportional-integrtal-derivative control (PID)      
+Linear quadratic regulator (LQR)     
+Model predictive control (MPC)
+## 7.3.Control Pipeline     
+The outputs of the controller are values for the control inputs: steering, acceleration, and brake      
+## 7.4.PID Control    
+https://www.youtube.com/watch?v=4Y7zG48uHRo    
+## 7.5.PID Pros and Cons    
+### Pros:
+Simple
+### Cons:
+Not sufficient for really complex problems    
+Need to apply different PID controllers for steering and acceleration which means it's hard to combine a latitudinal and longitudinal control        
+Depend on real-time error measurement which means it will probably fail when it subject to measurement delays              
 ## 7.6.Linear Quadratic Regulator
+https://github.com/ApolloAuto/apollo/blob/master/modules/common/math/linear_quadratic_regulator.cc           
+https://python-control.readthedocs.io/en/latest/generated/control.lqr.html         
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/30.jfif)  
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/31.jfif)  
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/32.jfif)  
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/33.jfif)  
 ## 7.7.Model Predictive Control  
 ## 7.8.Time Horizon and Vehicle Model
 ## 7.9.Optimization for MPC
