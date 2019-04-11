@@ -264,8 +264,4 @@ Take the vehicle model into consideration, so more accurate than PID control
 Work with different cost functions, so can optimize different costs in different situations        
 ### Cons:   
 Complex, slower, and harder to implement than PID control     
-# 8.Congratulations
-## 8.1.Congratulations from the Team
-## 8.2.Sebastian's Talk
-## 8.3.Self-Driving Car Engineer Nanodegree Program Project Demos
-
+# END
