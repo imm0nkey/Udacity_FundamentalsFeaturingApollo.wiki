@@ -247,13 +247,23 @@ https://python-control.readthedocs.io/en/latest/generated/control.lqr.html
 ## 7.7.Model Predictive Control    
 ### Three steps of MPC:     
 Build a model of the vehicle     
-Use an optimization engine to calculate control inputs over a finite time horizon    
-Implement the first set of control inputs
-## 7.8.Time Horizon and Vehicle Model
-## 7.9.Optimization for MPC
-## 7.10.MPC Pros and Cons 
-## 7.11.Control Projects from SDCND
-## 7.12.Summary   
+Use an optimization engine to calculate control inputs over a finite time horizon     
+Implement the first set of control inputs         
+## 7.8.Time Horizon and Vehicle Model    
+### Define a vehicle model    
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/34.jfif)      
+### Decide how far into the future we want MPC to look        
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/35.jfif)  
+### Send the model to an optimization engine that searches for the best control inputs     
+## 7.9.Optimization for MPC      
+The model and constraints and cost function are combined together and solve as an optimization problem    
+![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/35.jfif)      
+## 7.10.MPC Pros and Cons     
+### Pros:    
+Take the vehicle model into consideration, so more accurate than PID control    
+Work with different cost functions, so can optimize different costs in different situations        
+### Cons:   
+Complex, slower, and harder to implement than PID control     
 # 8.Congratulations
 ## 8.1.Congratulations from the Team
 ## 8.2.Sebastian's Talk
