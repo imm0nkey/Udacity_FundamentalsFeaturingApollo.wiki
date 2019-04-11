@@ -244,7 +244,11 @@ https://python-control.readthedocs.io/en/latest/generated/control.lqr.html
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/31.jfif)  
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/32.jfif)  
 ![Image text](https://github.com/imm0nkey/Img_Storage/blob/master/33.jfif)  
-## 7.7.Model Predictive Control  
+## 7.7.Model Predictive Control    
+### Three steps of MPC:     
+Build a model of the vehicle     
+Use an optimization engine to calculate control inputs over a finite time horizon    
+Implement the first set of control inputs
 ## 7.8.Time Horizon and Vehicle Model
 ## 7.9.Optimization for MPC
 ## 7.10.MPC Pros and Cons 
